@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Internship</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Unique Heading Font -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+    margin: 0;
+    font-family: "Bahnschrift Light", sans-serif;
+    background: url("{{ url_for('static', filename='bg21.png') }}") no-repeat center center fixed;
+    background-size: cover;
+}
+
+    .container {
+        background: #fffaf2;
+        width: 90%;
+        max-width: 900px;
+        margin: auto;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    /* SAME IMAGE (unchanged) */
+    .top-image {
+        height: 220px;
+        background: url("{{ url_for('static', filename='main18.png') }}") no-repeat center center fixed;
+    background-size: cover;
+        border-radius: 15px;
+        margin-bottom: 30px;
+    }
+
+    /* Improved Heading Only */
+    .main-heading {
+        text-align: center;
+        font-family: 'Cinzel', serif;
+        font-size: 52px;
+        font-weight: 700;
+        color: #8b5e3c;
+        margin-bottom: 30px;
+        text-decoration: underline;
+        letter-spacing: 3px;
+    }
+
+    .hack-list a {
+        display: block;
+        text-decoration: none;
+        background: linear-gradient(to right, #c8a165, #b8860b);
+        color: white;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        font-size: 20px;
+        transition: 0.3s;
+    }
+
+    .hack-list a:hover {
+        background: linear-gradient(to right, #a97142, #8b6508);
+        transform: translateX(8px);
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-image"></div>
+
+    <div class="main-heading">Internships</div>
+
+    <div class="hack-list">
+        <a href="/infosys">▶ Cyber Security Intern – Infosys</a>
+        <a href="/microsoft">▶ Software Engineering Intern – Microsoft</a>
+    </div>
+
+</div>
+
+</body>
+</html>

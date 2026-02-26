@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Signup</title>
+
+    <style>
+        body {
+            background: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .signup-container {
+            width: 850px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 25px rgba(0,0,0,0.2);
+        }
+
+        .signup-title {
+            font-size: 32px;
+            color: #925025;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-row label {
+            width: 200px;
+            font-weight: bold;
+            color: #925025;
+        }
+
+        .form-row input {
+            flex: 1;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .register-btn {
+            display: block;
+            margin: 30px auto 0;
+            padding: 10px 30px;
+            background: #925025;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .register-btn:hover {
+            background: #b36b34;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="signup-container">
+
+    <div class="signup-title">
+        Student Signup
+    </div>
+
+    <form method="POST" action="/student_signup" id="signupForm" autocomplete="off">
+
+        <div class="form-row">
+            <label>Student ID :</label>
+            <input type="text" name="student_id" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Student Name :</label>
+            <input type="text" name="student_name" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Student Email :</label>
+            <input type="email" name="student_email" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Password :</label>
+            <input type="password" name="password" required autocomplete="new-password">
+        </div>
+
+        <div class="form-row">
+            <label>Confirm Password :</label>
+            <input type="password" name="confirm_password" required autocomplete="new-password">
+        </div>
+
+        <div class="form-row">
+            <label>Department :</label>
+            <input type="text" name="department" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Year :</label>
+            <input type="text" name="year" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Skills :</label>
+            <input type="text" name="skills" required autocomplete="off">
+        </div>
+
+        <div class="form-row">
+            <label>Interest :</label>
+            <input type="text" name="interest" required autocomplete="off">
+        </div>
+
+        <button type="submit" class="register-btn">Register</button>
+
+    </form>
+</div>
+
+<script>
+window.onload = function() {
+    document.getElementById("signupForm").reset();
+};
+</script>
+
+</body>
+</html>

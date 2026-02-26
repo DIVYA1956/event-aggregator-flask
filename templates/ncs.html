@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Networking and Career Seminars</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Edwardian Style Web Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+    body {
+    margin: 0;
+    font-family: "Bahnschrift Light", sans-serif;
+    background: url("{{ url_for('static', filename='bg8.png') }}") no-repeat center center fixed;
+    background-size: cover;
+}
+
+    .container {
+        background: #fffaf2;
+        width: 90%;
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .top-image {
+    height: 240px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    
+    background: url("{{ url_for('static', filename='m7.png') }}") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+   
+
+    
+    .main-heading {
+        text-align: center;
+        font-size: 42px;
+        font-weight: bold;
+        color: #8b5e3c;
+        margin-bottom: 30px;
+        text-decoration: underline;
+    }
+
+    .info {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        background: #fdf4e3;
+        padding: 15px 20px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        background: #f6e6c7;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #5c4033;
+    }
+
+    .value {
+        margin-top: 5px;
+        color: #444;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 20px;
+        background: #b8860b;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #8b6508;
+    }
+
+    .back-btn {
+        float: right;
+        margin-top: 25px;
+        background: #8b5e3c;
+        color: white;
+        padding: 10px 18px;
+        text-decoration: none;
+        border-radius: 8px;
+    }
+
+    @media(max-width: 700px) {
+        .info {
+            grid-template-columns: 1fr;
+        }
+        .banner-text {
+            font-size: 40px;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+   <div class="top-image">
+        
+    </div>
+
+    <div class="main-heading">Nullcon Cyber Security Seminar</div>
+
+    <div class="info">
+        <div class="card">
+            <div class="label">Organizer</div>
+            <div class="value">Nullcon</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Mode</div>
+            <div class="value">Offline + Virtual</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Duration</div>
+            <div class="value">1–2 Days</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Cost</div>
+            <div class="value">Paid (Student Discounts Available)</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Topics</div>
+            <div class="value">Ethical Hacking, Malware Analysis, Research</div>
+        </div>
+
+        <div class="card">
+            <div class="label">Eligibility</div>
+            <div class="value">Students + Security Enthusiasts</div>
+        </div>
+    </div>
+
+    <a href="https://nullcon.net" target="_blank" class="btn">
+        Visit Official Website
+    </a>
+
+
+    <a href="hackathon" class="back-btn">Back</a>
+</body>
+</html>

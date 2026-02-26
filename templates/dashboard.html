@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- HEADER IMAGE -->
+    <div class="top-header"></div>
+
+    <!-- TITLE -->
+    <div class="main-title-section">
+        <h1 class="main-title">College Event Portal</h1>
+        <div class="title-line"></div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="container">
+
+        <div class="card">
+            <h3>User Login</h3>
+            <ul>
+                <li><a href="{{ url_for('profile') }}" class="login-link">Student</a></li>
+                
+                
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Events</h3>
+            <ul>
+                <li><a href="{{ url_for('hackathon') }}" class="login-link">Hackathon</a></li>
+<li><a href="{{ url_for('intern') }}" class="login-link">Internship</a></li>
+<li><a href="{{ url_for('seminar') }}" class="login-link">Seminar</a></li>
+        </div>
+
+    </div>
+
+</body>
+</html>
